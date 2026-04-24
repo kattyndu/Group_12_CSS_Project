@@ -1,3 +1,10 @@
+/* ================================================================
+   OKOYE CHUKWUNONSO .S — STYLESHEET
+================================================================ */
+
+/* ----------------------------------------------------------------
+     RESET & BASE
+    ---------------------------------------------------------------- */
 *,
 *::before,
 *::after {
@@ -17,12 +24,9 @@
     --text-lg: 1.3rem;
     --text-xl: 2rem;
 
-    --glass: rgba(255, 255, 255, 0.1);
-    --dark: #0f172a;
-    --color-bg-3: #e4dfd8;
-    --primary: #0ea5e9;
-    --secondary:#2563eb;
-    --light: #f8fafc;
+ /* ----------------------------------------------------------------
+   CSS CUSTOM PROPERTIES (DESIGN TOKENS)
+   --------------------------------------------------------------- */
 
     /* Colors */
     --color-bg:         #0a0d14;       /* deep navy-black */
@@ -36,6 +40,12 @@
     --color-text-muted: #7a8099;       /* muted / secondary text */
     --color-heading:    #f0ece3;       /* near-white headings */
     --color-white:      #ffffff;
+    --glass: rgba(255, 255, 255, 0.1);
+    --dark: #0f172a;
+    --color-bg-3: #e4dfd8;
+    --primary: #0ea5e9;
+    --secondary:#2563eb;
+    --light: #f8fafc;
   
     /* Typography */
     --font-heading: 'Playfair Display', Georgia, serif;
