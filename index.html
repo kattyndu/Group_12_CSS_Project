@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       BASIC PAGE INFORMATION
+       ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roamora Travels | Explore the World</title>
+  <meta name="description" content="Roamora Travels is a premium travel agency website featuring inspiring destinations, curated travel packages, and unforgettable global experiences.">
+
+  <!-- =========================================
+       GOOGLE FONTS
+       Headings: Montserrat
+       Body Text: Open Sans
+       ========================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <!-- =========================================
+       EXTERNAL CSS FILE
+       ========================================= -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- =========================================
+       SITE HEADER
+       Contains logo, navigation, and mobile
+       hamburger menu using only HTML/CSS
+       ========================================= -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">Roamora<span>Travels</span></a>
+
+      <!-- Mobile navigation checkbox -->
+      <input type="checkbox" id="menu-toggle-home" class="menu-toggle-checkbox">
+
+      <!-- Hamburger icon -->
+      <label for="menu-toggle-home" class="menu-toggle-label" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Main navigation -->
+      <nav class="site-nav">
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================
+       MAIN PAGE CONTENT
+       ========================================= -->
+  <main>
+
+    <!-- =========================================
+         HERO SECTION
+         ========================================= -->
+    <section class="hero hero-home">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="hero-tag">Luxury Escapes • Bold Adventures • Unforgettable Memories</p>
+        <h1>Explore the world with style, comfort, and excitement.</h1>
+        <p class="hero-text">
+          Roamora Travels creates premium travel experiences for people who want
+          more than an ordinary vacation. We help you discover remarkable places,
+          curated journeys, and moments you will remember for a lifetime.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+          <a href="packages.html" class="btn btn-secondary">View Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         AGENCY INTRODUCTION
+         ========================================= -->
+    <section class="section intro-section">
+      <div class="container split-layout">
+        <div class="text-content">
+          <span class="section-badge">Welcome to Roamora</span>
+          <h2>Travel planning that feels effortless, inspiring, and premium.</h2>
+          <p>
+            Roamora Travels is a modern travel agency dedicated to helping people
+            experience the world through carefully designed journeys, stunning
+            destinations, and seamless travel planning.
+          </p>
+          <p>
+            From tropical escapes and iconic cities to cultural landmarks and
+            mountain adventures, we create travel experiences that match your
+            taste, budget, and sense of adventure.
+          </p>
+        </div>
+
+        <div class="image-content">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+            alt="Tropical beach with palm trees, clear blue water, and relaxing vacation scenery"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         FEATURED DESTINATIONS
+         ========================================= -->
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Featured Destinations</span>
+          <h2>Dream destinations that instantly spark wanderlust.</h2>
+          <p>
+            Discover a selection of unforgettable locations loved by travelers
+            seeking beauty, culture, excitement, and premium experiences.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80"
+              alt="Paris city skyline with the Eiffel Tower during sunset"
+            >
+            <div class="card-content">
+              <h3>Paris, France</h3>
+              <p>
+                Discover elegant streets, timeless architecture, fine dining, and
+                unforgettable romance in one of Europe’s most iconic cities.
+              </p>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?auto=format&fit=crop&w=1000&q=80"
+              alt="Beautiful tropical scenery in Bali with a resort and palm trees"
+            >
+            <div class="card-content">
+              <h3>Bali, Indonesia</h3>
+              <p>
+                Enjoy breathtaking beaches, peaceful retreats, lush greenery, and
+                a luxurious island atmosphere filled with charm and adventure.
+              </p>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1000&q=80"
+              alt="Tokyo street at night with bright lights and city activity"
+            >
+            <div class="card-content">
+              <h3>Tokyo, Japan</h3>
+              <p>
+                Experience a vibrant mix of modern innovation, traditional beauty,
+                exciting food scenes, and unforgettable urban culture.
+              </p>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=80"
+              alt="Cape Town coastline with mountain views and scenic ocean landscape"
+            >
+            <div class="card-content">
+              <h3>Cape Town, South Africa</h3>
+              <p>
+                Explore dramatic mountains, scenic coastlines, local culture, and
+                adventurous outdoor experiences in a truly breathtaking setting.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         WHY CHOOSE US
+         ========================================= -->
+    <section class="section why-us-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Why Choose Us</span>
+          <h2>We turn travel ideas into seamless, memorable experiences.</h2>
+        </div>
+
+        <div class="why-us-grid">
+          <article class="feature-box">
+            <div class="feature-icon" aria-hidden="true">✈</div>
+            <h3>Curated Itineraries</h3>
+            <p>
+              Every trip is thoughtfully planned to balance comfort, excitement,
+              exploration, and unforgettable travel moments.
+            </p>
+          </article>
+
+          <article class="feature-box">
+            <div class="feature-icon" aria-hidden="true">🌍</div>
+            <h3>Global Expertise</h3>
+            <p>
+              We feature destinations across different continents, travel styles,
+              and price ranges to suit different travelers.
+            </p>
+          </article>
+
+          <article class="feature-box">
+            <div class="feature-icon" aria-hidden="true">★</div>
+            <h3>Premium Service</h3>
+            <p>
+              Our team focuses on smooth booking, quality planning, and a polished
+              travel experience from beginning to end.
+            </p>
+          </article>
+
+          <article class="feature-box">
+            <div class="feature-icon" aria-hidden="true">💼</div>
+            <h3>Flexible Packages</h3>
+            <p>
+              Choose from different travel packages designed for both stylish
+              travelers and those looking for great value.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         CALL TO ACTION
+         ========================================= -->
+    <section class="section cta-section">
+      <div class="container cta-banner">
+        <div class="cta-text">
+          <span class="section-badge">Start Your Journey</span>
+          <h2>Your next dream vacation starts here.</h2>
+          <p>
+            Browse destinations, compare travel packages, and begin planning an
+            experience that matches your travel goals and style.
+          </p>
+        </div>
+
+        <div class="cta-actions">
+          <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+          <a href="packages.html" class="btn btn-secondary-dark">View Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         TESTIMONIALS
+         ========================================= -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Testimonials</span>
+          <h2>What our travelers say about us.</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p>
+              “Roamora Travels planned the smoothest and most beautiful vacation
+              we have ever had. Every detail felt professional and carefully chosen.”
+            </p>
+            <h3>Amelia & James</h3>
+          </article>
+
+          <article class="testimonial-card">
+            <p>
+              “Our Bali trip was absolutely unforgettable. The hotel, excursions,
+              and planning were all exceptional from start to finish.”
+            </p>
+            <h3>Nadia R.</h3>
+          </article>
+
+          <article class="testimonial-card">
+            <p>
+              “I loved how easy the entire experience felt. The destination options
+              were exciting, and the service was excellent.”
+            </p>
+            <h3>Michael T.</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================
+       SITE FOOTER
+       ========================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Roamora Travels</h3>
+        <p>Explore the world with confidence, style, and unforgettable experiences.</p>
+      </div>
+
+      <div class="footer-links">
+        <p><strong>Email:</strong> hello@roamoratravels.com</p>
+        <p><strong>Phone:</strong> +1 (555) 472-9086</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
