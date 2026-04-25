@@ -671,6 +671,30 @@ textarea:focus {
   padding: 1rem;
   overflow: hidden;
 }
+.social-media {
+  margin-top: 15px;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  margin-top: 8px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: inherit;
+  font-size: 14px;
+}
+
+.social-item:hover {
+  color: #00aaff;
+}
 
 /* =========================================
    ICON STYLING (Font Awesome)
