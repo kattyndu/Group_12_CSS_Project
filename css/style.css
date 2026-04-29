@@ -716,7 +716,7 @@ textarea:focus {
   overflow: hidden;
   box-shadow: var(--shadow);
   background: var(--card-bg);
-  padding: 0; /* remove padding for full map edge */
+  padding: 0;
   transition: var(--transition);
 }
 
