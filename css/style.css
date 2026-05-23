@@ -837,7 +837,7 @@ textarea:focus {
     padding: 1rem 0;
   }
 
-  /* Open mobile menu when checkbox is checked */
+  
   .menu-toggle-checkbox:checked + .menu-toggle-label + .site-nav {
     max-height: 320px;
   }
